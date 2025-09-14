@@ -1,18 +1,14 @@
 #include <stdio.h>
-int main(void)
-#define a 2.54 //centimeters in one inch
-#define b 30.54 //centimeters in one pound
-{
-    float cm, pounds, inches;
+#define centimeters_in_one_inch 2.54f
+#define centimeters_in_one_foot 30.54f
+int main(void){
+    float height;
     printf("Введите высоту в сантиметрах(<=О для выхода из программы): ");
-    scanf("%f", &cm);
-    while (cm > 0)
-    {
-         inches = cm/a;
-         pounds = cm/b;
-         printf("%.1f см = %.2f футов, %.1f дюймов\n",cm, pounds, inches);
+    scanf("%f", &height);
+    while (height > 0){
+         printf("%.1f см = %d футов, %.1f дюймов\n",height, ((int)(height/centimeters_in_one_foot)), height/centimeters_in_one_inch);
          printf("Введите высоту в сантиметрах(<=О для выхода из программы): ");
-         scanf("%f", &cm);
+         scanf("%f", &height);
     }
     return 0;
 } 
