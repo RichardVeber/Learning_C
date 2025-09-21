@@ -12,6 +12,5 @@ int main (void){
         printf("Введите следующее число для первого операнда: ");
         scanf("%d", &operand_1);
     }
-    
     return 0; 
 }
