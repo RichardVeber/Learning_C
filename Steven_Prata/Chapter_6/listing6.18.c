@@ -1,0 +1,14 @@
+// rows2.c — применение зависимых вложенных циклов 
+#include <stdio.h> 
+int main(void){
+    const int ROWS = 6; 
+    const int CHARS = 6; 
+    int row; 
+    char ch;
+    for (row = 0; row < ROWS; row++ ){
+         for (ch = ('А' +row); ch < ('А' + CHARS); ch++) 
+             printf ("%c", ch) ; 
+        printf("\n");
+    }
+    return 0;
+}
